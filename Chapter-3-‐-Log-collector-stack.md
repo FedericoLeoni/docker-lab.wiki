@@ -43,5 +43,5 @@ This allows both metrics and logs to be analyzed in a single interface.
 
 For example, the image below shows how many errors each container has made in the last 5 minutes.
 
-<img width="798" height="417" alt="Screenshot 2026-03-12 165114" src="https://github.com/user-attachments/assets/b42cc62a-ad51-4709-bbbd-1fbba40b12ea" />
+<img width="638" height="387" alt="Screenshot 2026-03-12 165114" src="https://github.com/user-attachments/assets/b42cc62a-ad51-4709-bbbd-1fbba40b12ea" />
 
