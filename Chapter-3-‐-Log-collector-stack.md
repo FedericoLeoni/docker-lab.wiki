@@ -2,7 +2,7 @@ The infrastructure includes a log collection pipeline that allows system and con
 
 The log stack is composed of three main services:
 
-# **Promtail**
+# *Promtail*
 
 Promtail is the log collector.
 It reads log files from Docker and sends them to Loki.
@@ -14,8 +14,9 @@ You can also collect system logs or SSH logs (useful for alerting about brute fo
 
 Promtail attaches labels to the logs (such as container name or job type) so they can be filtered and queried later.
 
-<img width="500" height="350" alt="Screenshot 2026-03-12 162110" src="https://github.com/user-attachments/assets/98dad608-5f05-41bd-ad1a-d2fa4f921f83" />
-# # # # # ![alt](url)![alt](url)
+<img width="408" height="253****" alt="Screenshot 2026-03-12 162110" src="https://github.com/user-attachments/assets/2d609bbe-86fb-4cce-bf10-4eeb8f28500d" />
+
+
 
 # *Loki*
 
@@ -24,5 +25,23 @@ Loki is the log aggregation and indexing service.
 It receives logs from Promtail and stores them in a structured way, allowing them to be queried.
 Unlike traditional log systems, Loki does not fully index log content but instead indexes metadata labels, which makes it lightweight and efficient.
 
-Loki acts as the central log storage for the infrastructure.
+Loki acts as the central log storage for the infrastructure. As shown below, is important to set a retention to save disk space.
+
+<img width="285" height="379" alt="Screenshot 2026-03-12 163259" src="https://github.com/user-attachments/assets/f010dfa1-608e-48e4-b069-f5b3b17d4734" />
+
+# *Grafana*
+
+Grafana is used to visualize and query logs stored in Loki. Through Grafana it is possible to:
+
+* filter logs by labels (container, job, etc.)
+
+* correlate logs with metrics collected by Prometheus
+
+* create dashboards for troubleshooting and monitoring
+
+This allows both metrics and logs to be analyzed in a single interface.
+
+For example, the image below shows how many errors each container has made in the last 5 minutes.
+
+<img width="798" height="417" alt="Screenshot 2026-03-12 165114" src="https://github.com/user-attachments/assets/b42cc62a-ad51-4709-bbbd-1fbba40b12ea" />
 
