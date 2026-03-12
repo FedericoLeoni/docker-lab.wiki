@@ -1,6 +1,6 @@
 Welcome to the Docker-lab wiki!
 
-**INTRODUTION:**
+**INTRODUCTION:**
 
 This lab was created using only two small virtual machines and wants demonstrate how Docker could be useful for having different applications coexist on the same host. 
 All containers, networks and volumes are declared in docker compose file. 
