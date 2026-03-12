@@ -1,0 +1,31 @@
+All docker infrastructure is declared in the docker-compose.yml file.
+
+In this file are declared 8 containers, 3 networks and 2 volumes.
+
+
+The necessary containerers are:
+* Prometheus: 
+* Node-Exporter:
+* Grafana 
+* Loki
+* Promtail
+* CRM
+* CRM-DB
+* CAdvisor
+
+Some containers need to execute commands at startup (for example, read config files), so the command field is specified.
+
+Networks:
+
+There are 3 networks declared with the aim of segmenting the infrastructure:
+* Frontend (external)
+* Backend (internal)
+* onitoring (internal network dedicated only to monitoring services)
+
+Each container is connected only to the necessary networks
+Web exposure is also limited to only the necessary containers, 
+and it is good practice to open only the necessary ports on the firewall.
+
+Volumes:
+
+Docker volumes are only 2 (crm and crm-db), because the others are bind mounts (real host volumes that are only intended to read files).
