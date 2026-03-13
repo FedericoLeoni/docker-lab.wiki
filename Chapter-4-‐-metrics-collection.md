@@ -23,6 +23,7 @@ You can see anyway alerts collects by Prometheus in Grafana:
 
 <img width="951" height="429" alt="Screenshot 2026-03-11 210609" src="https://github.com/user-attachments/assets/bdde9f40-7a19-44d7-b523-2da72fefb0bf" />
 
+
 # *Node-Exporter*
 
 Node Exporter exposes host-level metrics to Prometheus.
@@ -78,3 +79,6 @@ This is a preview of this dashboard in my environment:
 <img width="792" height="345" alt="Screenshot 2026-03-13 113424" src="https://github.com/user-attachments/assets/bbc021df-8cc6-43b1-bcf9-65f92ca083c4" />
 
 
+# *Conclusions*
+
+I think a customer is satisfied with the control they can have of their infrastructure through grafana, avoiding spending a lot of money.
