@@ -75,6 +75,6 @@ If you use Node-exporter - Prometheus - Grafana stack, you can import a preconfi
 
 This is a preview of this dashboard in my environment:
 
-<img width="638" height="286" alt="Screenshot 2026-03-11 210521" src="https://github.com/user-attachments/assets/bf56182c-3ee1-4bf2-9a36-683d6bde53f1" />
+<img width="792" height="345" alt="Screenshot 2026-03-13 113424" src="https://github.com/user-attachments/assets/bbc021df-8cc6-43b1-bcf9-65f92ca083c4" />
 
 
