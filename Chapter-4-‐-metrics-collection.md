@@ -63,5 +63,18 @@ Grafana
 
 Grafana is used to visualize metrics collected by Prometheus.
 
-It connects to Prometheus as a data source and displays metrics through dashboards.
+It connects to Prometheus as data source and displays metrics through dashboards and alerts.
+
+<img width="566" height="370" alt="Screenshot 2026-03-13 112404" src="https://github.com/user-attachments/assets/9fe1725a-7a97-4559-8d6a-4205090049a8" />
+
+If you use Node-exporter - Prometheus - Grafana stack, you can import a preconfigured dashboard called "Node Exporter Full", insering only his ID (1860)
+
+(https://grafana.com/grafana/dashboards/12486-node-exporter-full/)
+
+<img width="380" height="351" alt="Screenshot 2026-03-13 112958" src="https://github.com/user-attachments/assets/34713473-ba1a-4a95-9348-375cd4f81a73" />
+
+This is a preview of this dashboard in my environment:
+
+<img width="638" height="286" alt="Screenshot 2026-03-11 210521" src="https://github.com/user-attachments/assets/bf56182c-3ee1-4bf2-9a36-683d6bde53f1" />
+
 
