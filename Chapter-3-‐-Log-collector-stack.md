@@ -3,13 +3,21 @@ The infrastructure includes a log collection pipeline that allows system and con
 The log stack is composed of three main services:
 
 * Promtail
+* Loki
+* Grafana
+
+The diagram below shows how the stack works:
+
+<img width="234" height="560" alt="logstackfinale drawio (2)" src="https://github.com/user-attachments/assets/f5a98ede-0ac3-423c-aa95-0bc70c2ff0d8" />
+
+
 
 # *Promtail*
 
 Promtail is the log collector.
 It reads log files from Docker and sends them to Loki.
 
-In this project Promtail collects logs from /var/lib/docker/containers.
+In this project Promtail collects logs only from /var/lib/docker/containers. If you want collect logs from other machines in your network, you can their IP address in the field "targets"
 
 You can also collect system logs or SSH logs (useful for alerting about brute force attacks) adding the respective log path.
 
