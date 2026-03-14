@@ -2,6 +2,8 @@ The infrastructure includes a log collection pipeline that allows system and con
 
 The log stack is composed of three main services:
 
+* Promtail
+
 # *Promtail*
 
 Promtail is the log collector.
