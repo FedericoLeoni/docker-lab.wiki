@@ -29,6 +29,9 @@ There are 3 networks declared with the aim of segmenting the infrastructure:
 
 Each container is connected only to the networks it needs. Web exposure is limited to the necessary services, and it is good practice to open only the firewall ports that are explicitly required.
 
+<img width="792" height="223" alt="Copia di stackfull drawio (1)" src="https://github.com/user-attachments/assets/9e5789f7-1955-4958-9f7f-2d735e689468" />
+
+
 # *Volumes*
 
 Only two Docker volumes are used (crm and crm-db).
