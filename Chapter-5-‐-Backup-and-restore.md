@@ -39,4 +39,9 @@ You can easily config the task as shown below:
 
 <img width="781" height="401" alt="Screenshot 2026-03-11 155425" src="https://github.com/user-attachments/assets/a878c586-04e6-4086-8b65-f297b08db39e" />
 
+# *Restore*
+
+I thik that showing the restore procedure to  the customers grants you an high reliability level.
+
+In this case, the procedure of restore is the following:
 
