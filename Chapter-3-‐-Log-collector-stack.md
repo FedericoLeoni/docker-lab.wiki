@@ -17,7 +17,7 @@ The diagram below shows how the stack works:
 Promtail is the log collector.
 It reads log files from Docker and sends them to Loki.
 
-In this project Promtail collects logs only from /var/lib/docker/containers. If you want collect logs from other machines in your network, you can their IP address in the field "targets"
+In this project Promtail collects logs only from /var/lib/docker/containers. If you want collect logs from other machines in your network, you can add their IP address in the field "targets"
 
 You can also collect system logs or SSH logs (useful for alerting about brute force attacks) adding the respective log path.
 
