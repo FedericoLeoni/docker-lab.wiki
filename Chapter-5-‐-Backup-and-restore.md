@@ -43,5 +43,62 @@ You can easily config the task as shown below:
 
 I thik that showing the restore procedure to  the customers grants you an high reliability level.
 
-In this case, the procedure of restore is the following:
+For this I want to show the crm database restore procedure:
+
+* ### Step 1 – Enter the container and drop the database
+
+Enter the crm-db container and connect to MySQL:
+
+```bash
+docker exec -it crm-db bash
+mysql -u root -pxxxxx
+```
+
+Drop the EspoCRM database:
+
+```SQL
+DROP DATABASE espocrm;
+EXIT;
+```
+
+* ### Step 2 – Retrieve the latest backup
+
+At this point the database no longer exists.
+If you try to access the CRM via the web interface, you will receive an internal error.
+
+Exit the container and copy the latest '''bash .sql''' backup from Truenas using '''bash rsync'''.
+
+* ### Step 3 – Recreate the database and restore the backup
+
+Enter the crm-db container again and reconnect to MySQL using the commands shown above.
+
+At this point, recreate the database:
+
+```SQL
+CREATE DATABASE espocrm;
+EXIT;
+```
+
+Exit from container, return in the directory where you've the backup file and run the restore command:
+
+```bash
+cat db_backup.sql | docker exec -i crm-db mysql -u root -prootpass espocrm
+```
+
+If you access to EspoCRM via web interface again, you now see the application fully restored. 
+
+
+<img width="919" height="145" alt="Screenshot 2026-03-15 114641" src="https://github.com/user-attachments/assets/9c7f0b28-98da-44e0-b252-7564b57f7e78" />
+
+
+If you enter into database from crm-db container, you see all records restored (in this case i have run a query that shows the meeting created via webpage).
+
+
+<img width="956" height="211" alt="Screenshot 2026-03-15 115102" src="https://github.com/user-attachments/assets/259e7dda-6c4d-437a-812a-0e699b77a984" />
+
+
+
+
+
+
 
