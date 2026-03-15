@@ -2,9 +2,9 @@
 
 # *Introduction*
 
-This lab was created using only two small virtual machines and wants demonstrate how Docker could be useful for having different applications coexist on the same host. 
+This lab was created using only two small virtual machines and wants demonstrate *how Docker could be useful for having different applications coexist on the same host*. 
 
-All containers, networks and volumes are declared in docker compose file. 
+All containers, networks and volumes are declared in ``` docker-compose.yml ``` file. 
 
 This is a didactic lab and its use in a production environment is strongly discouraged. 
 If you have computational capacity, it would be useful to implement an HA cluster.
