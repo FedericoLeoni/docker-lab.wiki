@@ -1,6 +1,4 @@
-All docker infrastructure is declared in the ```docker-compose.yml``` file.
-
-In this file are declared **8 containers, 3 networks and 2 volumes.**
+In ```docker-compose.yml``` file are declared **8 containers, 3 networks and 2 volumes.**
 
 # *Containers*
 
