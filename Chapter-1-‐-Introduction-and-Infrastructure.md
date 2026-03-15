@@ -27,7 +27,7 @@ VM-NAS
 * 2 x 16 GB vDisk (configured as mirror for data pool)
 
 
-In the diagram below, you can see the schema of this lab:
+In the diagram below, you can see the logic schema of this lab:
 
 <img width="528" height="454" alt="stackfull drawio (2)" src="https://github.com/user-attachments/assets/87632649-68bf-4338-82ee-5ef9ba963d91" />
 
