@@ -7,7 +7,7 @@ This lab was created using only two small virtual machines and wants demonstrate
 All containers, networks and volumes are declared in docker compose file. 
 
 This is a didactic lab and its use in a production environment is strongly discouraged. 
-If you have computational capacity, it would be useful to implement in an HA cluster.
+If you have computational capacity, it would be useful to implement an HA cluster.
 
 
 # *Infrastructure*
@@ -25,3 +25,10 @@ VM-NAS
 * 4096 MB RAM
 * 20 GB vDisk (for operating system)
 * 2 x 16 GB vDisk (configured as mirror for data pool)
+
+
+In the diagram below, you can see the schema of this lab:
+
+<img width="528" height="454" alt="stackfull drawio (2)" src="https://github.com/user-attachments/assets/87632649-68bf-4338-82ee-5ef9ba963d91" />
+
+
