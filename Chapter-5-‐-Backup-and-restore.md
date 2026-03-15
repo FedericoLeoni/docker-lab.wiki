@@ -37,6 +37,7 @@ The script works as follows:
 
 <img width="781" height="371" alt="Screenshot 2026-03-11 155639" src="https://github.com/user-attachments/assets/f2782990-9847-4547-974e-9bf8fcfad88a" />
 
+
 If you enter in the Truenas web interface and navigate to ``` Data Protection ```, you can add a **cloud sync task**.
 I choose Google Drive to test this feature because it offers Google authentication, that's really easy and fast.
 
