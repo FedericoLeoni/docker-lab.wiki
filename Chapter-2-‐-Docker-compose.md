@@ -2,15 +2,15 @@ In ```docker-compose.yml``` file are declared **8 containers, 3 networks and 2 v
 
 # *Containers*
 
-The necessary containerers are:
-* Prometheus
-* Node-Exporter
-* Grafana 
-* Loki
-* Promtail
-* CRM
-* CRM-DB
-* CAdvisor
+The containerers declared are:
+* EspoCRM: main CRM application
+* Mariadb: database used by the CRM
+* Node-Exporter: exposes system data
+* CAdvisor: exposes container data
+* Prometheus: collects data from Node-exporter and CAdvidor 
+* Promtail: collects logs from system
+* Loki: indexes logs collected by Promtail
+* Grafana: visualizes system dashboards using Prometheus and Node-Exporter
 
 Some containers need to execute commands at startup (for example, read config files), so the command field is specified.
 
