@@ -1,6 +1,6 @@
-All docker infrastructure is declared in the docker-compose.yml file.
+All docker infrastructure is declared in the ```docker-compose.yml``` file.
 
-In this file are declared 8 containers, 3 networks and 2 volumes.
+In this file are declared **8 containers, 3 networks and 2 volumes.**
 
 # *Containers*
 
@@ -22,19 +22,19 @@ The diagram below shows how docker container infrastructure is configured: we ca
 
 # *Networks*
 
-There are 3 networks declared with the aim of segmenting the infrastructure:
+There are _3 networks_ declared with the aim of segmenting the infrastructure:
 * Frontend (external)
 * Backend (internal)
 * Monitoring (internal network dedicated only to monitoring services)
 
-Each container is connected only to the networks it needs. Web exposure is limited to the necessary services, and it is good practice to open only the firewall ports that are explicitly required.
+Each container is connected only to the networks it needs and web exposure is limited to the necessary services
 
 <img width="792" height="223" alt="Copia di stackfull drawio (1)" src="https://github.com/user-attachments/assets/9e5789f7-1955-4958-9f7f-2d735e689468" />
 
 
 # *Volumes*
 
-Only two Docker volumes are used (crm and crm-db).
+Only _two Docker volumes_ are used (crm and crm-db).
 The other mounts are bind mounts, which map directories from the host system and are used for read-only access to host files.
 
 
