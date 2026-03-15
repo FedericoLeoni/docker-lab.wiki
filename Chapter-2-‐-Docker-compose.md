@@ -16,9 +16,10 @@ The necessary containerers are:
 
 Some containers need to execute commands at startup (for example, read config files), so the command field is specified.
 
-The diagram below shows how docker container infrastructure is configured: we can see that only 2 container are reachable by users via web and we can see how containers works in the environment.
+The diagram below shows how container infrastructure is configured: we can see that only 2 container are reachable by users via web and we can see how the various stacks work.
 
-<img width="358" height="304" alt="stackfull drawio" src="https://github.com/user-attachments/assets/124dc450-390d-43bf-8df4-4641980b26f2" />
+<img width="528" height="454" alt="stackfull drawio (2)" src="https://github.com/user-attachments/assets/fbe0ce96-ff58-4dc5-8b7b-7cd53999315d" />
+
 
 # *Networks*
 
