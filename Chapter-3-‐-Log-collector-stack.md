@@ -15,14 +15,14 @@ The diagram below shows how the stack works:
 # *Promtail*
 
 Promtail is the log collector.
-It reads log files from Docker and sends them to Loki.
+_It reads log files from Docker and sends them to Loki._
 
-In this project Promtail collects logs only from /var/lib/docker/containers. If you want collect logs from other machines in your network, you can add their IP address in the field "targets"
+In this project Promtail collects logs only from ```/var/lib/docker/containers```. If you want collect logs from other machines in your network, you can add their IP address in the field "targets"
 
-You can also collect system logs or SSH logs (useful for alerting about brute force attacks) adding the respective log path.
+We collect only Docker's log, but ou can also collect system logs or SSH logs adding the respective log path.
 
 
-Promtail attaches labels to the logs (such as container name or job type) so they can be filtered and queried later.
+Promtail attaches labels to the logs so they can be filtered and queried later.
 
 <img width="408" height="253****" alt="Screenshot 2026-03-12 162110" src="https://github.com/user-attachments/assets/2d609bbe-86fb-4cce-bf10-4eeb8f28500d" />
 
@@ -33,7 +33,6 @@ Promtail attaches labels to the logs (such as container name or job type) so the
 Loki is the log aggregation and indexing service.
 
 It receives logs from Promtail and stores them in a structured way, allowing them to be queried.
-Unlike traditional log systems, Loki does not fully index log content but instead indexes metadata labels, which makes it lightweight and efficient.
 
 Loki acts as the central log storage for the infrastructure. As shown below, is important to set a retention to save disk space.
 
