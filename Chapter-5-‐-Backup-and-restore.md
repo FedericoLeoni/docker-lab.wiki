@@ -92,7 +92,7 @@ EXIT;
 Exit from container, return in the directory where you've the backup file and run the restore command:
 
 ```bash
-cat db_backup.sql | docker exec -i crm-db mysql -u root -prootpass espocrm
+cat db_backup.sql | docker exec -i crm-db mysql -u root -pxxxxx espocrm
 ```
 
 If you access to EspoCRM via web interface again and see all data, the restore has success. 
