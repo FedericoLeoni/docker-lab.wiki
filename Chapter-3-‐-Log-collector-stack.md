@@ -33,7 +33,6 @@ Promtail attaches labels to the logs so they can be filtered and queried later.
 Loki is the log aggregation and indexing service.
 
 It receives logs from Promtail and stores them in a structured way, allowing them to be queried.
-
 Loki acts as the central log storage for the infrastructure. As shown below, is important to set a retention to save disk space.
 
 <img width="285" height="379" alt="Screenshot 2026-03-12 163259" src="https://github.com/user-attachments/assets/f010dfa1-608e-48e4-b069-f5b3b17d4734" />
@@ -43,9 +42,7 @@ Loki acts as the central log storage for the infrastructure. As shown below, is 
 Grafana is used to visualize and query logs stored in Loki. Through Grafana it is possible to:
 
 * filter logs by labels (container, job, etc.)
-
 * correlate logs with metrics collected by Prometheus
-
 * create dashboards for troubleshooting and monitoring
 
 This allows both metrics and logs to be analyzed in a single interface.
