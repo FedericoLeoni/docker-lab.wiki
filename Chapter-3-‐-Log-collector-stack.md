@@ -19,7 +19,7 @@ _It reads log files from Docker and sends them to Loki._
 
 In this project Promtail collects logs only from ```/var/lib/docker/containers```. If you want collect logs from other machines in your network, you can add their IP address in the field "targets"
 
-We collect only Docker's log, but ou can also collect system logs or SSH logs adding the respective log path.
+We collect only Docker's log, but you can also collect system logs or SSH logs adding the respective log path.
 
 
 Promtail attaches labels to the logs so they can be filtered and queried later.
