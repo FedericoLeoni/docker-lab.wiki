@@ -6,13 +6,13 @@ As shown below, we have also a cloud backup in this environment:
 
 
 
-# *Backup script explaination*
+# *Backup script explanation*
 
 In the ```backup``` repository there is the backup script, which goes to backup local files to a Truenas VM.
 
 The Truenas VM has a minimal setup with 2 16 GB disks in mirror config and only one pool.
 
-The script backs up EspoCRM database and ``` docker-compose.yml ``` file. I should also to backup the entire ``` config ``` directory of the project
+The script backs up EspoCRM database and ``` docker-compose.yml ``` file. I should also back up the entire ``` config ``` directory of the project
 
 The directories on the NAS where backups are performed are: 
 
@@ -47,7 +47,7 @@ You can easily config the task as shown below:
 
 # *Restore*
 
-I thik that showing the restore procedure to  the customers grants you an high reliability level.
+I think that showing the restore procedure to  the customers grants you a high reliability level.
 
 For this I want to show the EspoCRM database restore procedure:
 
