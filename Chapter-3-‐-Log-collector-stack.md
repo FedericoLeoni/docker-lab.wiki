@@ -24,8 +24,6 @@ We collect only Docker's log, but ou can also collect system logs or SSH logs ad
 
 Promtail attaches labels to the logs so they can be filtered and queried later.
 
-<img width="408" height="253****" alt="Screenshot 2026-03-12 162110" src="https://github.com/user-attachments/assets/2d609bbe-86fb-4cce-bf10-4eeb8f28500d" />
-
 
 
 # *Loki*
@@ -51,3 +49,6 @@ For example, the image below shows how many errors each container has made in th
 
 <img width="638" height="387" alt="Screenshot 2026-03-12 165114" src="https://github.com/user-attachments/assets/b42cc62a-ad51-4709-bbbd-1fbba40b12ea" />
 
+The only thing that you need to do is add loki as data source as shown below:
+
+<img width="346" height="237" alt="Screenshot 2026-03-16 103138" src="https://github.com/user-attachments/assets/8d62af08-e681-40fa-80c6-ab447919ad6b" />
