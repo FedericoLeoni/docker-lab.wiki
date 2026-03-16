@@ -21,7 +21,7 @@ The services from which prometheus collects data and the frequency of collection
 
 The alert of the system and Docker are declared in ```alerts.yml```.
 
-Is not a good idea expose the Prometheus web interface because it doesn't have autentication, but you can see alerts collects in Grafana.
+It is not a good idea to expose the Prometheus web interface because it does not have authentication, but you can see alerts collected in Grafana.
 
 <img width="951" height="429" alt="Screenshot 2026-03-11 210609" src="https://github.com/user-attachments/assets/bdde9f40-7a19-44d7-b523-2da72fefb0bf" />
 
@@ -58,7 +58,7 @@ It connects to Prometheus as data source and displays metrics through dashboards
 
 <img width="566" height="370" alt="Screenshot 2026-03-13 112404" src="https://github.com/user-attachments/assets/9fe1725a-7a97-4559-8d6a-4205090049a8" />
 
-If you use Node-exporter - Prometheus - Grafana stack, you can import a preconfigured dashboard called ```Node Exporter Full```, insering only his ID ```1860```.
+If you use Node-exporter - Prometheus - Grafana stack, you can import a preconfigured dashboard called ```Node Exporter Full```, by insering only its ID ```1860```.
 
 (https://grafana.com/grafana/dashboards/12486-node-exporter-full/)
 
