@@ -16,7 +16,7 @@ I have used only 2 VM's with the following specifics:
 
 VM-Docker: 
 * Debian 12 OS 
-* vCPU's 
+* 2 vCPU's 
 * 4096 MB RAM
 * 20 GB vDisk
 
