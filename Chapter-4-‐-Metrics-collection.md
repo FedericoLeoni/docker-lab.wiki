@@ -8,7 +8,7 @@ The stack is composed of:
 
 The stack logic is simple:
 
-Prometheus collects data from Node-Exporter (system metrics) and CAdvisor (container data)
+Prometheus collects data from Node-Exporter (system metrics) and CAdvisor (container data), creates alerts and show all through Grafana.
 
 # *Prometheus*
 
