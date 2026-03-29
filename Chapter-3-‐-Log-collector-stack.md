@@ -15,14 +15,14 @@ The diagram below shows how the stack works:
 # *Promtail*
 
 Promtail is the log collector.
-_It reads log files from Docker and sends them to Loki._
+**It reads log files from Docker and sends them to Loki.**
 
-In this project Promtail collects logs only from ```/var/lib/docker/containers```. If you want collect logs from other machines in your network, you can add their IP address in the field "targets"
+In this project Promtail collects logs only from ``` localhost ```. If you want collect logs from other machines in your network, you can add their IP address in the field ``` targets ```.
 
-We collect only Docker's log, but you can also collect system logs or SSH logs adding the respective log path.
+We collect only Docker's log (``` /var/lib/docker/containers/*/*.log ```), but you can also collect system logs or SSH logs adding the respective path.
 
 
-Promtail attaches labels to the logs so they can be filtered and queried later.
+Promtail attaches labels to the logs, so they can be filtered and queried later.
 
 
 
@@ -37,7 +37,7 @@ Loki acts as the central log storage for the infrastructure. As shown below, is 
 
 # *Grafana*
 
-Grafana is used to visualize and query logs stored in Loki. Through Grafana it is possible to:
+Grafana is used to visualize and query logs stored in Loki. Through Grafana is possible:
 
 * filter logs by labels (container, job, etc.)
 * correlate logs with metrics collected by Prometheus
