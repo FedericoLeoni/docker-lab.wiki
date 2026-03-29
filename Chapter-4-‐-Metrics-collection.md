@@ -12,7 +12,9 @@ Prometheus collects data from Node-Exporter (system metrics) and CAdvisor (conta
 
 # *Prometheus*
 
-The services from which prometheus collects data and the frequency of collection are defined in the ```prometheus.yml``` file:
+The services from which prometheus collects data and the frequency of collection are defined in the ```prometheus.yml``` file.
+
+In particular:
 
 * ```scrape_interval```: defines the frequency of the data collection
 * ```scrape_config```: defines the services that collects the metrics
@@ -70,6 +72,3 @@ This is a preview of this dashboard in my environment:
 <img width="792" height="345" alt="Screenshot 2026-03-13 113424" src="https://github.com/user-attachments/assets/bbc021df-8cc6-43b1-bcf9-65f92ca083c4" />
 
 
-# *Conclusions*
-
-I think a customer is satisfied with the control they can have of their infrastructure through grafana, avoiding spending a lot of money.
