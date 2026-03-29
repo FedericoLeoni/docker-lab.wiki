@@ -26,7 +26,7 @@ I also created a user called ``` backupuser ``` for backups.
 The script transfers data via ```rsync```, so it is essential that you _generate SSH keys on the Docker VM_ and copy the public key to the NAS with the command: ``` ssh-copy-id backupuser@IP_TRUENAS ```
 
 The script works as follows:
-* Enter in the database container and dump EspoCRM DB
+* Enter the database container and dump EspoCRM DB
 * Back up docker compose files
 * Transfers them to the NAS via ```rsync```
 * Cleans up local copies
@@ -47,7 +47,7 @@ You can easily configure the task as shown below:
 
 # *Restore*
 
-I think that showing the restore procedure to  the customers grants you a high reliability level.
+I think that showing the restore procedure to the customers grants you a high reliability level.
 
 For this I want to show the EspoCRM database restore procedure:
 
@@ -92,7 +92,7 @@ CREATE DATABASE espocrm;
 EXIT;
 ```
 
-Exit from container, return in the directory where you've the backup file and run the restore command:
+Exit from container, return to the directory where you've the backup file and run the restore command:
 
 ```bash
 cat db_backup.sql | docker exec -i crm-db mysql -u root -pxxxxx espocrm
