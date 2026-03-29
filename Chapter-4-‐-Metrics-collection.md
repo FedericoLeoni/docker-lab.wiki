@@ -8,11 +8,12 @@ The stack is composed of:
 
 The stack logic is simple:
 
-Prometheus collects data from Node-Exporter (system metrics) and CAdvisor (container data), creates alerts and show all through Grafana.
+Prometheus collects data from Node-Exporter (system metrics) and CAdvisor (container data), creates alerts and shows all through Grafana.
 
 # *Prometheus*
 
 The services from which prometheus collects data and the frequency of collection are defined in the ```prometheus.yml``` file:
+
 * ```scrape_interval```: defines the frequency of the data collection
 * ```scrape_config```: defines the services that collects the metrics
 * ```rule_files```: defines the file yml where are declared the alerts.
