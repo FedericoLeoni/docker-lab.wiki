@@ -31,7 +31,9 @@ The script works as follows:
 * Transfers them to the NAS via ```rsync```
 * Cleans up local copies
 
-**N.B: be sure that backup user has R&W permission in destination folder**
+**N.B: be sure that backup user has R&W permission in destination folder**.
+
+You can fully automated this script using ```crontab```.
 
 # *Config cloud backups*
 
