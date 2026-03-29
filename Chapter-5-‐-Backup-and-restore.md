@@ -1,4 +1,4 @@
-Having backups in an operating environment is essential, but backups is useless if the restore is not tested, so I've decided to demonstrate the restore test. 
+Having backups in an operating environment is essential, but backups are useless if the restore is not tested, so I've decided to demonstrate the restore test. 
 
 As shown below, we have also a cloud backup in this environment:
 
@@ -23,7 +23,7 @@ mnt/pool1/backup/docker
 
 I also created a user called ``` backupuser ``` for backups.
 
-The script transfers data via ```rsync```, so is essential that you _generate SSH keys on the Docker VM_ and copy the public key to the NAS with the command: ``` ssh-copy-id backupuser@IP_TRUENAS ```
+The script transfers data via ```rsync```, so it is essential that you _generate SSH keys on the Docker VM_ and copy the public key to the NAS with the command: ``` ssh-copy-id backupuser@IP_TRUENAS ```
 
 The script works as follows:
 * Enter in the database container and dump EspoCRM DB
@@ -39,9 +39,9 @@ The script works as follows:
 
 
 If you enter in the Truenas web interface and navigate to ``` Data Protection ```, you can add a **cloud sync task**.
-I choose Google Drive to test this feature because it offers Google authentication, that's really easy and fast.
+I chose Google Drive to test this feature because it offers Google authentication, that's really easy and fast.
 
-You can easily config the task as shown below:
+You can easily configure the task as shown below:
 
 <img width="781" height="401" alt="Screenshot 2026-03-11 155425" src="https://github.com/user-attachments/assets/a878c586-04e6-4086-8b65-f297b08db39e" />
 
@@ -77,7 +77,7 @@ If you try to access the CRM via the web interface, you will receive an internal
 Exit from container and copy the latest ```.sql``` backup from Truenas using ```rsync```:
 
 ```bash 
-rsync -avz backupuser@192.168.1.186:/mnt/pool1/backup/db/db_last_bck.sql /root/docker-lab/backup
+rsync -avz backupuser@<IP_NAS>:/mnt/pool1/backup/db/db_last_bck.sql /root/docker-lab/backup
 ```
 
 
@@ -98,7 +98,7 @@ Exit from container, return in the directory where you've the backup file and ru
 cat db_backup.sql | docker exec -i crm-db mysql -u root -pxxxxx espocrm
 ```
 
-If you access to EspoCRM via web interface again, you can see all data restored. 
+If you access EspoCRM via web interface again, you can see all data restored. 
 
 
 <img width="919" height="145" alt="Screenshot 2026-03-15 114641" src="https://github.com/user-attachments/assets/9c7f0b28-98da-44e0-b252-7564b57f7e78" />
