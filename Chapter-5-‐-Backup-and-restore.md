@@ -33,7 +33,7 @@ The script works as follows:
 
 **N.B: be sure that backup user has R&W permission in destination folder**.
 
-You can fully automated this script using ```crontab```.
+You can fully automate this script using ```crontab```.
 
 # *Config cloud backups*
 
