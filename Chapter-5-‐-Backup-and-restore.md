@@ -26,14 +26,14 @@ I also created a user called ``` backupuser ``` for backups.
 The script transfers data via ```rsync```, so is essential that you _generate SSH keys on the Docker VM_ and copy the public key to the NAS with the command: ``` ssh-copy-id backupuser@IP_TRUENAS ```
 
 The script works as follows:
-* Enter in the database container and dump espocrm DB
+* Enter in the database container and dump EspoCRM DB
 * Back up docker compose files
 * Transfers them to the NAS via ```rsync```
 * Cleans up local copies
 
 **N.B: be sure that backup user has R&W permission in destination folder**
 
-# *Config Google Drive backups*
+# *Config cloud backups*
 
 <img width="781" height="371" alt="Screenshot 2026-03-11 155639" src="https://github.com/user-attachments/assets/f2782990-9847-4547-974e-9bf8fcfad88a" />
 
@@ -53,7 +53,7 @@ For this I want to show the EspoCRM database restore procedure:
 
 * ### Step 1: Enter into container and drop database
 
-Enter in the crm-db container and connect to MySQL:
+Enter in the crm-db container and connect to MariaDB:
 
 ```bash
 docker exec -it crm-db bash
@@ -75,12 +75,15 @@ If you try to access the CRM via the web interface, you will receive an internal
 <img width="1916" height="88" alt="Screenshot 2026-03-15 111349" src="https://github.com/user-attachments/assets/604f7a34-8ea1-45ab-8c49-be29a331ca46" />
 
 Exit from container and copy the latest ```.sql``` backup from Truenas using ```rsync```:
-```rsync -avz backupuser@192.168.1.186:/mnt/pool1/backup/db/db_last_bck.sql /root/docker-lab/backup```.
+
+```bash 
+rsync -avz backupuser@192.168.1.186:/mnt/pool1/backup/db/db_last_bck.sql /root/docker-lab/backup
+```
 
 
 * ### Step 3: Recreate the database and restore the backup
 
-Enter in crm-db container again and reconnect to MySQL using the commands shown above.
+Enter in crm-db container again and reconnect to MariaDB using the commands shown above.
 
 At this point, recreate the database:
 
@@ -95,13 +98,14 @@ Exit from container, return in the directory where you've the backup file and ru
 cat db_backup.sql | docker exec -i crm-db mysql -u root -pxxxxx espocrm
 ```
 
-If you access to EspoCRM via web interface again and see all data, the restore has success. 
+If you access to EspoCRM via web interface again, you can see all data restored. 
 
 
 <img width="919" height="145" alt="Screenshot 2026-03-15 114641" src="https://github.com/user-attachments/assets/9c7f0b28-98da-44e0-b252-7564b57f7e78" />
 
 
-If you try to enter into database from crm-db container, you see all records restored (in this case i have run a query that shows the meeting created via webpage).
+If you try to run a query in EspoCRM DB, you can see all records restored.
+
 
 ``` SQL
 SELECT *
