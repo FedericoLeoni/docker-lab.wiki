@@ -12,7 +12,7 @@ In the ```backup``` repository there is the backup script, which goes to backup 
 
 The Truenas VM has a minimal setup with 2 16 GB disks in mirror config and only one pool.
 
-The script backs up EspoCRM database and ``` docker-compose.yml ``` file. I should also back up the entire ``` config ``` directory of the project
+The script backs up EspoCRM database and ``` docker-compose.yml ``` file. I should also back up the entire ``` config ``` directory of the project.
 
 The directories on the NAS where backups are performed are: 
 
@@ -23,7 +23,7 @@ mnt/pool1/backup/docker
 
 I also created a user called ``` backupuser ``` for backups.
 
-The script transfers data via ```rsync```, so it is essential that you _generate SSH keys on the Docker VM_ and copy the public key to the NAS with the command: ``` ssh-copy-id backupuser@IP_TRUENAS ```
+The script transfers data via ```rsync```, so it is essential that you _generate SSH keys on the Docker VM_ and copy the public key to the NAS with the command: ``` ssh-copy-id backupuser@IP_TRUENAS ```.
 
 The script works as follows:
 * Enter the database container and dump EspoCRM DB
