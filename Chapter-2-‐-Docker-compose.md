@@ -7,12 +7,12 @@ The containerers declared are:
 * Mariadb: database used by the CRM
 * Node-Exporter: exposes system data
 * CAdvisor: exposes container data
-* Prometheus: collects data from Node-exporter and CAdvidor 
+* Prometheus: collects data from Node-Exporter and CAdvidor 
 * Promtail: collects logs from system
 * Loki: indexes logs collected by Promtail
 * Grafana: visualizes system dashboards using Prometheus and Node-Exporter
 
-Some containers need to execute commands at startup (for example, read config files), so the command field is specified.
+Some containers need to execute commands at startup (for example, read config files), so the ``` command ``` field is specified.
 
 The diagram below shows how container infrastructure is configured: we can see that only 2 container are reachable by users via web and we can see how the various stacks work.
 
