@@ -17,7 +17,7 @@ The diagram below shows how the stack works:
 Promtail is the log collector.
 **It reads log files from Docker and sends them to Loki.**
 
-In this project Promtail collects logs only from ``` localhost ```. If you want collect logs from other machines in your network, you can add their IP address in the field ``` targets ```.
+In this project Promtail collects logs only from ``` localhost ```. If you want to collect logs from other machines in your network, you can add their IP address in the field ``` targets ```.
 
 We collect only Docker's log (``` /var/lib/docker/containers/*/*.log ```), but you can also collect system logs or SSH logs adding the respective path.
 
@@ -31,13 +31,13 @@ Promtail attaches labels to the logs, so they can be filtered and queried later.
 Loki is the log aggregation and indexing service.
 
 It receives logs from Promtail and stores them in a structured way, allowing them to be queried.
-Loki acts as the central log storage for the infrastructure. As shown below, is important to set a retention to save disk space.
+Loki acts as the central log storage for the infrastructure. As shown below, it is important to set a retention to save disk space.
 
 <img width="285" height="379" alt="Screenshot 2026-03-12 163259" src="https://github.com/user-attachments/assets/f010dfa1-608e-48e4-b069-f5b3b17d4734" />
 
 # *Grafana*
 
-Grafana is used to visualize and query logs stored in Loki. Through Grafana is possible:
+Grafana is used to visualize and query logs stored in Loki. Through Grafana it is possible:
 
 * filter logs by labels (container, job, etc.)
 * correlate logs with metrics collected by Prometheus
